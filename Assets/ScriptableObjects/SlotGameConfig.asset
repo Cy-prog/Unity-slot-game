@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cee1915579a55dc238ab2c2d4087ccc4, type: 3}
+  m_Name: SlotGameConfig
+  m_EditorClassIdentifier: 
+  reelCount: 3
+  visibleRows: 3
+  startingCredits: 1000
+  refillAmount: 500
+  betOptions: 0a000000190000003200000064000000fa000000
+  defaultBetIndex: 1
+  freeSpinsForTwoScatters: 3
+  freeSpinsForThreeScatters: 8
+  freeSpinsWinMultiplier: 2
+  useCryptoRng: 1
+  debugSeed: 12345
+  symbols:
+  - {fileID: 11400000, guid: 913eb49827b542c62cea61eabeb921ec, type: 2}
+  - {fileID: 11400000, guid: 492994120815bed3acc4908e2a77e7e5, type: 2}
+  - {fileID: 11400000, guid: cea9c3280d4365d2ce6db80ca26f66a5, type: 2}
+  - {fileID: 11400000, guid: 3a9d5bfa7c1c8095a4c5450f39e0cd8b, type: 2}
+  - {fileID: 11400000, guid: 38d73026d10bc22ce0fd31ba8d9be56f, type: 2}
+  - {fileID: 11400000, guid: 5e40f67adbed3a49dbe451644c11c1eb, type: 2}
+  - {fileID: 11400000, guid: 5950feb161f884f42c2bbe40295801a4, type: 2}
+  - {fileID: 11400000, guid: 2816fdd7275b7156a0bdf67c76a5918f, type: 2}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a3b2d9ce456fc5630b2b276222b0655, type: 3}
+  m_Name: Symbol_Clover
+  m_EditorClassIdentifier: 
+  symbolId: clover
+  displayName: Clover
+  symbolType: 2
+  icon: {fileID: 21300000, guid: 1e52594ff7005f6bcf81fcbb018201e5, type: 3}
+  accentColor: {r: 0.35, g: 0.95, b: 0.48, a: 1.0}
+  spawnWeight: 18
+  payoutThreeOfAKind: 10
+  payoutTwoOfAKind: 0.0
+  isWild: 0
+  isScatter: 0
