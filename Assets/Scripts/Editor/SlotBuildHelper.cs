@@ -50,6 +50,11 @@ namespace SlotGame.Editor
         {
             Directory.CreateDirectory(WebGLOutputDir);
 
+            PlayerSettings.productName = "Lucky Crown Slots";
+            PlayerSettings.runInBackground = true;
+            PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Disabled;
+            PlayerSettings.WebGL.decompressionFallback = true;
+
             BuildPlayerOptions options = new BuildPlayerOptions
             {
                 scenes = new[] { MainScenePath },
